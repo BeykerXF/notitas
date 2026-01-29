@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Ti 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hearts-container"></div> 
+    <div class="blur-layer"></div>
+    
+
+    <header>
+        <h1 class="titulo-aniversario">
+            4to Aniversario 
+            <img src="img/C.png" alt="Corazón" class="corazon-aniversario">
+        </h1>
+    </header>
+
+<div id="home" class="list">
+  <div class="card" onclick="openSection('wrapped')">💖 Nuestro Wrapped</div>
+  <div class="card" onclick="openSection('photos')">📸 Nuestras Fotos</div>
+  <div class="card" onclick="openSection('letter')">💌 Mi Cartita</div>
+  <div class="card" onclick="openSection('notes')">💡 Curiosidades</div>
+</div>
+
+<section id="wrapped" class="section">
+  <div class="back" onclick="goHome()">← Volver</div>
+  <div class="wrapped-container">
+    <h2 class="wrapped-title">Nuestro Wrapped Mensual ✨</h2>
+
+    <div class="wrapped-grid">
+      <div class="stat-card w-1">
+        <span class="icon">⏰</span>
+        <h3>Este mes compartimos</h3>
+        <p class="value">307 Horas</p>
+        <p class="comment">"Y en las que no, te extrañé"</p>
+      </div>
+
+      <div class="stat-card w-2">
+        <span class="icon">📅</span>
+        <h3>Días con más tiempo</h3>
+        <ul class="top-list">
+          <li>🥇 2026/01/09-2026/01/12</li>
+          <li>🥈 2026/01/16-2026/01/19</li>
+          <li>🥉 2025/12/30-2926/01/02</li>
+        </ul>
+        <p class="comment">"Ojalá cada vez sean más"</p>
+      </div>
+
+      <div class="stat-card full-width w-3"> 
+        <span class="icon">🔥</span>
+        <h3>Más horas seguidas juntos</h3>
+        <p class="value">Del 09 al 12 de Enero</p>
+        <p class="sub-value">Total: 71 Horas</p>
+        <p class="comment">"Aun así siento que faltaron"</p>
+      </div>
+
+      <div class="stat-card w-4">
+        <span class="icon">🎵</span>
+        <h3>Canción que más escuché pesandote</h3>
+        <p class="song">Line Without a Hook</p>
+        <p class="artist">Ricky Montgomery</p>
+        <p class="comment">"Le agarré cariño"</p>
+      </div>
+
+      <div class="stat-card w-5">
+        <span class="icon">⌛</span>
+        <h3>Máximo tiempo separados</h3>
+        <p class="value">02 al 09 de Enero</p>
+        <p class="sub-value">168 Horas</p>
+        <p class="comment">"Mi tiempo menos favorito"</p>
+      </div>
+
+      <div class="stat-card full-width w-6">
+        <span class="icon">📊</span>
+        <h3>Momentos de este mes</h3>
+        <div class="chart-container">
+          <div class="pie-chart"></div>
+          <ul class="chart-legend">
+            <li><span class="dot c1"></span> Cariñitos (40%)</li>
+            <li><span class="dot c2"></span> Flojera (20%)</li>
+            <li><span class="dot c3"></span> Conflictos (10%)</li>
+            <li><span class="dot c4"></span> Picardía (10%)</li>
+            <li><span class="dot c5"></span> Peleas (10%)</li>
+            <li><span class="dot c6"></span> Durmiendo (5%)</li>
+            <li><span class="dot c7"></span> Tristeza (5%)</li>
+          </ul>
+        </div>
+        <p class="comment">"Varias cosillas..."</p>
+      </div>
+
+      <div class="stat-card w-7">
+        <span class="icon">📝</span>
+        <h3>Notas entregadas</h3>
+        <p class="value">37</p>
+        <p class="comment">"Y aún quedan..."</p>
+      </div>
+
+      <div class="stat-card w-8">
+        <span class="icon">🗣️</span>
+        <h3>Top 3 Palabras</h3>
+        <ul class="top-list">
+          <li>1. Te amo</li>
+          <li>2. Te extraño</li>
+          <li>3. Tonto</li>
+        </ul>
+        <p class="comment">"curioso el top 3 jejej"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="photos" class="section">
+  <div class="back" onclick="goHome()">← Volver</div>
+  <div class="gallery-container">
+    <div id="foto-1" class="photo-card" onclick="openModal('img/1.jpg')"><img src="img/1.jpg"><span>"Me encanto este dia, el calor de tu pecho me hace sentir comodo, como si fueras mi hogar"</span></div>
+    <div id="foto-2" class="photo-card" onclick="openModal('img/2.jpg')"><img src="img/2.jpg"><span>"Que lindo estos momentos donde buscamos de dios juntos y con tu familia"</span></div>
+    <div id="foto-3" class="photo-card" onclick="openModal('img/3.jpg')"><img src="img/3.jpg"><span>"Nuetra primera navidad juntos, un momento muy especial que marca el inicio de todas las que vendrán"</span></div>
+    <div id="foto-4" class="photo-card" onclick="openModal('img/4.jpg')"><img src="img/4.jpg"><span>"Simplemente convivir contigo como si fuera un dia más en el hogar, llena mi corazón de tranquilidad"</span></div>
+    <div id="foto-5" class="photo-card" onclick="openModal('img/5.jpg')"><img src="img/5.jpg"><span>"Eres muy linda, tu carita es mi favorita jejej"</span></div>
+    <div id="foto-6" class="photo-card" onclick="openModal('img/6.jpg')"><img src="img/6.jpg"><span>"Una salida luego de un dia de total relajamiento siempre hace bien"</span></div>
+    <div id="foto-7" class="photo-card" onclick="openModal('img/7.jpg')"><img src="img/7.jpg"><span>"Me encanta lo tranquila que te ves junto a mi"</span></div>
+    <div id="foto-8" class="photo-card" onclick="openModal('img/8.jpg')"><img src="img/8.jpg"><span>"Una muy bella foto junto al amor de mi vida y mi mejor amigo de toda la vida"</span></div>
+    <div id="foto-9" class="photo-card" onclick="openModal('img/9.jpg')"><img src="img/9.jpg"><span>"Tan linda y sexy como siempre, comenzando el año nuevo juntosss"</span></div>
+    <div id="foto-10" class="photo-card" onclick="openModal('img/10.jpg')"><img src="img/10.jpg"><span>"Simplemente mi foto favorita del mes, que wapa"</span></div>
+  </div>
+</section>
+
+<section id="letter" class="section">
+  <div class="back" onclick="goHome()">← Volver</div>
+  <div class="container-letter">
+    <div class="envelope-wrapper" id="main-envelope">
+      <div class="envelope">
+        <div class="letter-content">
+          <div class="text-letter">
+            <strong>Para mi viejita,</strong>
+            <p>
+              Este mes estuvo repleto de distintas emociones, tanto positivas como negativas, este mes te extrañé más de lo habitual quizás puede ser porque cada vez me siento más cercano a ti, cada vez siento más comodidad contigo.
+            </p>
+            <p>
+              También este mes hablamos mucho sobre el futuro, hasta conversamos sobre nuestra futura casa y hijos, me parece tan conmovedor que ambos tengamos estás intenciones con el otro y que las podamos compartir es la mejor sensación de mundo. Tuvimos momentos difíciles pero aún así estuvimos para el otro.
+            </p>
+            <p>
+              También he fortalecido mi conexión con dios gracias a ti, y hemos conectado más con el juntos, le agradezco por tenerte hoy en día a mi lado no tienes ni idea la alegría que siento estando a tu lado. Contigo puedo pelear, jugar y dormir me gusta compartir momentos contigo hasta en el aburriendo porque a pesar de que no haya nada que hacer ni decir solo con verte y sentirte es suficiente.
+            </p>
+            <p>
+              Cada día ocupas un pedazo más grande en mi y no puedo evitar imaginar el futuro sin tí a mi lado. Este mes me sentí muy orgulloso de ti ya que a pesar de los duros momentos que viviste en este periodo de tiempo te mantuviste fuerte, y aunque yo se que eres bastante capaz en todo no quiero que cargues con todo solas, quiero ser tu apoyo para aligerar ese peso se lo mucho que te esfuerzas días con día por mejor y admiro mucho eso.
+            </p>
+            <p>
+              Espero que el próximo mes y los que le siguen podamos seguir creciendo juntos, no tienes idea las formas distintas en las que te amo y lo que significas para mí.
+            </p>
+            <p style="text-align: center; margin-top: 20px;">
+              <strong>Simplemente eres el amor de mi vida.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="heart-icon"></div>
+      <div class="tap-right"></div>
+      <div class="tap-left"></div>
+    </div>
+  </div>
+</section>
+
+<section id="notes" class="section">
+  <div class="back" onclick="goHome()">← Volver</div>
+  <div class="notes-box">
+    <h2 style="text-align: center; color: var(--heart-color); margin-bottom: 20px;">Pequeñas Curiosidades 🤔</h2>
+    
+    <div class="curiosity-item" onclick="toggleAnswer(this)">
+      <div class="question">1. Por que esta canción?</div>
+      <div class="answer">Al igual que tu galería de fotos, la canción habla de "congelar" momentos. Es una forma de decirle que, aunque el tiempo pase, lo que siento por ti no cambiará guardando esos bellos momentos en fotos.</div>
+    </div>
+
+    <div class="curiosity-item" onclick="toggleAnswer(this)">
+      <div class="question">2. ¿Por que esta carta digital?</div>
+      <div class="answer">Queria una idea innovadora y que pudiera representar mejor las ideas y de una forma mas dinamica 🍕</div>
+    </div>
+
+    <div class="curiosity-item" onclick="toggleAnswer(this)">
+      <div class="question">3. ¿Esto es solo para esta ocasión?</div>
+      <div class="answer">No, de hecho la iré actualizando con nuevas funciones y curiosidades, pasate de vez en cuando jejej</div>
+    </div>
+
+    <div class="curiosity-item" onclick="toggleAnswer(this)">
+      <div class="question">4. ¿Por qué tardaste tanto haciendola?</div>
+      <div class="answer">Se que se ve sencilla pero  esta hecho desde cero, tiene alrededor de 850 lineas de codigo, además hay algunos secreto(hay dias especiales, cupones, puedes reclamar ventajas y otras detalles que tendras que averiguar.</div>
+    </div>
+
+    <div class="curiosity-item" onclick="toggleAnswer(this)">
+      <div class="question">5. ¿Cuando nos casaremos?</div>
+      <div class="answer">Antes de eso tengo que darte algo muyyy importante</div>
+    </div>
+  </div>
+</section>
+
+<div id="modal" class="modal" onclick="this.classList.remove('active')"><img id="modalImg"></div>
+
+<div class="music-player" id="player-container">
+    <img src="img/R.jpg" alt="Portada" class="player-cover">
+    <div class="song-info">
+        <span class="song-title">Photograph</span>
+        <span class="song-artist">Ed Sheeran</span>
+        <div class="song-meaning">
+            """Photograph" es una declaración de que el amor, aunque a veces duele, es el único refugio capaz de sanarnos. La canción nos enseña que podemos "congelar" el tiempo en un recuerdo eterno donde los corazones no se rompen ni el sentimiento cambia a pesar de la distancia. Es la promesa de que, sin importar qué tan lejos estemos, siempre llevaremos al otro en lo más profundo, porque el hogar no es un lugar, sino la persona a la que siempre elegimos volver."
+        </div>
+    </div>
+    <div class="player-controls">
+        <button id="play-pause-btn">
+            <img src="img/play.png" id="btn-icon" alt="Play">
+        </button>
+    </div>
+</div>
+
+<audio id="bg-music" loop>
+  <source src="sound/Ed Sheeran_photograph.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+<section id="calendario" class="section">
+    <div class="back" onclick="goHome()">← Volver</div>
+    <iframe src="calendario.html" style="width:100%; height:80vh; border:none; border-radius:20px;"></iframe>
+</section>
+
+<section id="scanner" class="section">
+    <div class="back" onclick="goHome()">← Volver</div>
+    <iframe src="scanner.html" style="width:100%; height:80vh; border:none; border-radius:20px;"></iframe>
+</section>
+
+<section id="together" class="section">
+    <div class="back" onclick="goHome()">← Volver</div>
+    <iframe src="together.html" style="width:100%; height:80vh; border:none; border-radius:20px;"></iframe>
+</section>
+
+<nav class="bottom-nav">
+    <div class="nav-item" onclick="goHome()">
+        <span>🏠</span>
+        <p>Inicio</p>
+    </div>
+    <div class="nav-item" onclick="openSection('calendario')">
+        <span>📅</span>
+        <p>Calendario</p>
+    </div>
+    <div class="nav-item" onclick="openSection('scanner')">
+        <span>📷</span>
+        <p>Scanner</p>
+    </div>
+    <div class="nav-item" onclick="openSection('together')">
+        <span>👩‍❤️‍👨</span>
+        <p>Together</p>
+    </div>
+</nav>
+</html>
